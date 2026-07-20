@@ -18,15 +18,10 @@
 
 - Other: Linux, Cisco Packet Tracer, ETL Development, Jira
 
-### 🚀 Featured Projects
-📌 ** **
+### Certifications 
 
-📌 ** **
-
-📌 ** **
-
-📌 ** **
-
+- Google Data Analytics Professional Certificate: https://www.credly.com/badges/614061e2-a689-4536-8d54-79c7acf36768/public_url
+  
 ### 📫 Connect with Me
 - 💼 LinkedIn: https://linkedin.com/in/jasong123
 - 📧 Email: guanjason22@gmail.com
