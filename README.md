@@ -12,12 +12,11 @@
 
 ### 🛠️ Technologies & Tools
 
-Data Analysis: Python, SQL, R/R Studio, Microsoft Excel (Pivot Table, Functions, Visualization) 
+- Data Analysis: Python, SQL (MySQL | Google BigQuery), R/R Studio, Google Sheets, Microsoft Excel (Pivot Table, Functions, Visualization) 
 
-Data & Visualization: Python (Pandas, NumPy, Matplotlib), Tableau, R Studio (ggplot2) 
+- Data & Visualization: Python (Pandas, NumPy, Matplotlib), Tableau, R Studio (ggplot2) 
 
-**Other**
-- Linux, Cisco Packet Tracer, ETL Development, Jira
+- Other: Linux, Cisco Packet Tracer, ETL Development, Jira
 
 ### 🚀 Featured Projects
 📌 ** **
