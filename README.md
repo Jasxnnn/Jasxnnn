@@ -10,6 +10,26 @@
 - 📊 Enjoy working on projects involving data/databases cleaning, data visualization, and exploratory data analysis
 - 🔍 Always looking to learn new technologies and solve real-world problems with data
 
+### 📌 Featured Projects
+
+*Selected Projects are pinned below.*
+
+- **Municipal Open Data ETL Pipeline** — ETL Development, Data Validation/Management, Python, FastAPI, React, TypeScript, Docker
+
+  Built an ETL pipeline and data inventory system for municipal open data.
+
+- **NTSB Aviation Accident Analysis** — Excel, Tableau, Exploratory Data Analysis
+
+  Analyzed ~88,900 aviation accident records to identify trends and factors associated with aviation accidents.
+
+- **NYC Motor Vehicle Collision Analysis & SQL Database Design** — MySQL, SQL Queries, Database Design/Modeling
+
+  Designed a normalized relational database and analyzed NYC motor vehicle collision data.
+
+- **SSH Honeypot Attacker Behavior Analysis** — Python, R, Linux, Statistical Tests, Bash scripting, Data Visualization (Plotly Express, Seaborn, Matplotlib)
+
+  Analyzed 4,851 attacker sessions to investigate how system configurations influenced attacker behavior.
+
 ### 🛠️ Technologies & Tools
 
 - Data Analysis: Python, SQL (MySQL | Google BigQuery), R/R Studio, Google Sheets, Microsoft Excel (Pivot Table, Functions, Visualization) 
